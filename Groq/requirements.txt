@@ -1,0 +1,36 @@
+# Core RAG dependencies
+langchain
+langchain-groq
+langchain-community
+langchain-core
+
+# Vector database
+chromadb
+
+# Embeddings
+sentence-transformers
+transformers
+torch
+
+# Web framework
+streamlit
+
+# HTTP client for API calls
+httpx
+requests
+
+# Data processing
+pandas
+numpy
+
+# File handling
+python-dotenv
+pypdf
+python-docx
+
+# Utilities
+tiktoken
+pydantic
+
+# Optional: For better performance
+accelerate

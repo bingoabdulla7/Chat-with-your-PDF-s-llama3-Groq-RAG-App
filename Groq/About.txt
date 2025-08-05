@@ -1,0 +1,10 @@
+🤖 What is this app?
+It’s a PDF Question Answering App using:
+
+✅ Streamlit (for the UI)
+
+✅ LangChain (for RAG logic)
+
+✅ Groq + LLaMA3 (for fast AI answers)
+
+✅ HuggingFace Embeddings + Chroma (for searching relevant PDF content)
